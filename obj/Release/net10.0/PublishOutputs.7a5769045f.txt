@@ -1,0 +1,7 @@
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Release\net10.0\publish\Python_Project.exe
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Release\net10.0\publish\appsettings.json
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Release\net10.0\publish\Python_Project.dll
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Release\net10.0\publish\Python_Project.deps.json
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Release\net10.0\publish\Python_Project.runtimeconfig.json
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Release\net10.0\publish\Python_Project.pdb

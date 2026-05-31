@@ -1,0 +1,4 @@
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Debug\net10.0\Python_Project.exe
+C:\Users\Windows 10 Pro\Downloads\Python_Project\bin\Debug\net10.0\Python_Project.dll
+C:\Users\Windows 10 Pro\Downloads\Tmp\Project-greens\bin\Debug\net10.0\Python_Project.exe
+C:\Users\Windows 10 Pro\Downloads\Tmp\Project-greens\bin\Debug\net10.0\Python_Project.dll
